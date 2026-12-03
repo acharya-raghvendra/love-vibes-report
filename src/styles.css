@@ -325,3 +325,10 @@
     color-mix(in oklab, var(--on-surface) 6%, transparent)
   );
 }
+
+/* AiSensy WhatsApp widget (src/components/aisensy-widget.tsx). Its own CSS uses !important;
+   the #id selector wins. Kept inside the screen on phones; hidden when printing. */
+#df-btn-cont .df-btn{bottom:calc(24px + env(safe-area-inset-bottom,0px)) !important;right:16px !important}
+#df-btn-cont .df-btn-content{max-width:calc(100vw - 32px) !important}
+@media (min-width:640px){#df-btn-cont .df-btn{right:24px !important}}
+@media print{#df-btn-cont{display:none !important}}
